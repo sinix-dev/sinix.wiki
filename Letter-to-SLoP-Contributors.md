@@ -11,3 +11,7 @@ you can choose any path which you like to go on.
 - Regardless of how big your contributions are, your contributions
 will get valued and get mentioned in the official [sinix.dev](https://sinix.dev) contributions
 list.
+
+We hope you are as excited in being a part of the Sinix community, as we are while inviting you all. 
+We'll start from 25th Sept as per SloP schedule, till then enjoy the [playlist](https://www.youtube.com/playlist?list=PLQtcdujGlO4UDh83DxJhtbrTIN_LmztDR) on the projects
+walkthrough 🍿
