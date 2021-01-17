@@ -34,5 +34,5 @@ browse(){
 ```
 [Source](https://github.com/sinix-dev/sinix/blob/90423894a9e776e9ea2fdb7f13967920a80403c5/components/Sidebar.vue#L28)
 
-In here, Frontends signals to Backend every time user selects a file from his/her local computer
+In here, Frontend signals to Backend every time user selects a file from his/her local computer
 to install. It sends `file` - the path to that file - to the backend to install it successfully.
